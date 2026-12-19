@@ -69,4 +69,14 @@ Du hast außerdem das Recht, dich bei einer Datenschutzaufsichtsbehörde zu besc
 Österreichische Datenschutzbehörde:
 https://www.dsb.gv.at/
 
+### Freiwillige Unterstützung
+
+MatiScan bietet die Möglichkeit, den Entwickler freiwillig über In-App-Käufe zu unterstützen. Die Zahlungsabwicklung erfolgt über Apple StoreKit. MatiScan fragt keine Kreditkarten- oder Bankdaten ab.
+
+Datenschutzbestimmungen von Apple:
+https://www.apple.com/de/legal/privacy/de-ww/
+
+### QR-Codes und externe Links
+
+Erkannte Internetlinks können auf Wunsch des Benutzers geöffnet werden. Für externe Webseiten gelten die Datenschutzbestimmungen der jeweiligen Betreiber.
 © 2026 Bajram Kadriu. Alle Rechte vorbehalten.
